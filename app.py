@@ -1,9 +1,22 @@
 tasks = []
 
-task = input("Enter a task: ")
-tasks.append(task)
+while True:
+    print("\nTodo App")
+    print("1. Add task")
+    print("2.view tasks")
+    print("3. Exit")
 
-print("Your Tasks.")
-for t in tasks:
-    print("-", t)
-    
+    choice = input("Choose option: ")
+
+    if choice == "1":
+        task = input("Enter task: ")
+        tasks.append(task)
+        print("Task added.")
+    elif choice == "2":
+        print("Your Tasks:")
+        for task in tasks:
+            print("-", task)
+    elif choice == "3":
+        break
+    else:
+        print("Invalid choice.")
